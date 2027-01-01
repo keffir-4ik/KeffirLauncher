@@ -14,12 +14,12 @@
   <meta property="og:image" content="https://keffir-4ik.github.io/KeffirLauncher/fox.webp">
   <link rel="icon" href="fox-head.svg" type="image/svg+xml">
   <link rel="preload" href="fox.webp" as="image">
-  <link rel="preload" href="PixelifySans.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="MinecraftRus.ttf" as="font" type="font/ttf" crossorigin>
   <style>
     @font-face {
-      font-family: "Pixelify Sans";
-      src: url("PixelifySans.ttf") format("truetype");
-      font-weight: 400 700;
+      font-family: "Minecraft Rus";
+      src: url("MinecraftRus.ttf") format("truetype");
+      font-weight: 400;
       font-display: swap;
     }
     :root {
@@ -33,7 +33,7 @@
     body {
       background: #191412;
       color: var(--snow);
-      font: 500 18px/1.3 "Pixelify Sans", system-ui, sans-serif;
+      font: 400 18px/1.42 "Minecraft Rus", system-ui, sans-serif;
       text-shadow: 2px 2px 0 #100b07;
     }
     main {
@@ -69,10 +69,10 @@
     }
     p {
       margin-top: clamp(20px, 3.5vh, 36px);
-      font-size: clamp(20px, 1.8vw, 27px);
+      font-size: clamp(19px, 1.66vw, 26px);
       text-wrap: balance;
     }
-    strong { color: #ffb268; font-weight: 650 }
+    strong { color: #ffb268; font-weight: 400 }
     .cta {
       display: flex;
       align-items: center;
@@ -86,8 +86,8 @@
       color: #28170e;
       text-shadow: 0 2px #ffbd7d;
       text-decoration: none;
-      font-size: clamp(24px, 2.26vw, 34px);
-      font-weight: 700;
+      font-size: clamp(22px, 2.12vw, 32px);
+      font-weight: 400;
       line-height: 1.15;
       box-shadow: inset 0 var(--step) #ffc78b, inset var(--step) 0 #ffb264,
         inset calc(-1 * var(--step)) 0 #d4570e, inset 0 calc(-2 * var(--step)) #9d390d,
@@ -134,9 +134,9 @@
       .content { width: min(90vw, 480px) }
       .scene { height: 71%; top: auto; object-position: 61% bottom }
       main::before { background: linear-gradient(#191412 29%, #191412ed 35%, #1914129c 51%, transparent 73%) }
-      p { font-size: clamp(17px, 4.9vw, 24px); margin-top: 2.7svh }
-      .cta { font-size: clamp(18px, 5.48vw, 29px); margin-top: 3svh; min-height: clamp(68px, 10svh, 104px) }
-      small { font-size: clamp(15px, 4vw, 19px) }
+      p { font-size: clamp(14px, 4.42vw, 21px); margin-top: 2.7svh }
+      .cta { font-size: clamp(17px, 5.2vw, 27px); margin-top: 3svh; min-height: clamp(68px, 10svh, 104px) }
+      small { font-size: clamp(14px, 3.8vw, 18px) }
     }
     @media (max-height: 660px) and (orientation: landscape) {
       main { align-items: center; justify-items: start; padding: 4vh 5vw }
@@ -144,7 +144,7 @@
       .scene { height: 100%; object-position: 50% bottom }
       main::before { background: linear-gradient(90deg, #100e0df2, #191412ac 42%, transparent 77%) }
       h1 img { width: min(86%, 65vh) }
-      p { font-size: clamp(15px, 2.35vw, 21px); margin-top: 3vh }
+      p { font-size: clamp(14px, 2.2vw, 20px); margin-top: 3vh }
       .cta { min-height: clamp(52px, 15vh, 88px); font-size: min(2.94vw, 25px); margin-top: 4vh }
       small { font-size: clamp(13px, 2vw, 17px); margin-top: 4vh }
     }
@@ -156,11 +156,11 @@
     <div class="content" data-enter>
       <h1><img src="fox-title.svg" width="432" height="202" alt="Keffir Launcher"></h1>
       <p>Заходи на сервер Keffir!<br>Лаунчер сам установит сборку<br><strong>Better Than Adventure!</strong> и моды.</p>
-      <a class="cta" href="https://github.com/keffir-4ik/KeffirLauncher/releases/download/launcher-2.0.0-alpha.11/KeffirLauncher-2.0.0-alpha.11-x64-setup.exe" download>
+      <a class="cta" href="https://github.com/keffir-4ik/KeffirLauncher/releases/download/launcher-2.0.0-alpha.12/KeffirLauncher-2.0.0-alpha.12-x64-setup.exe" download>
         <svg viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><path d="M7 1h2v6h3v2h-2v2H8v1H7v-1H6V9H4V7h3zM1 11h2v2h10v-2h2v4H1z"/></svg>
         Скачать для Windows
       </a>
-      <small><span>Windows x64</span> <span>297 МБ</span> <span>Alpha 11</span></small>
+      <small><span>Windows x64</span> <span>297 МБ</span> <span>Alpha 12</span></small>
     </div>
   </main>
 </body>
