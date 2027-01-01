@@ -1,0 +1,74 @@
+<!doctype html>
+<!-- Keffir download page -->
+<html lang="ru" data-type="software" data-radius="sharp" data-buttons="solid" data-motion="quiet">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#201127">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="gaming">
+  <title>Скачать Keffir Launcher для Windows</title>
+  <meta name="description" content="Играй на сервере Keffir. Сборка Better Than Adventure!, Java и моды устанавливаются автоматически.">
+  <meta property="og:title" content="Keffir Launcher для Windows">
+  <meta property="og:description" content="Скачай лаунчер и заходи на сервер Keffir.">
+  <meta property="og:image" content="https://keffir-4ik.github.io/KeffirLauncher/fox.webp">
+  <link rel="icon" href="face.svg">
+  <link rel="preload" href="fox.webp" as="image">
+  <style>
+    @font-face{font-family:Keffir;src:url(latin.woff2);font-weight:200 1000;font-display:swap}
+    @font-face{font-family:Keffir;src:url(cyrillic.woff2);font-weight:200 1000;font-display:swap;unicode-range:U+0400-052F}
+    *{box-sizing:border-box}
+    body,h1,p{margin:0}
+    body{background:#1b1024;color:#ffefdf;font:750 18px/1.45 Keffir,system-ui,sans-serif}
+    main{isolation:isolate;position:relative;display:grid;align-items:center;min-height:100vh;min-height:100svh;padding:clamp(36px,6vh,92px) 7vw}
+    .scene{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% bottom;z-index:-2}
+    main::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#150b22f5 0%,#1b0e22c9 31%,#1b0e220f 67%,transparent);z-index:-1}
+    .content{width:min(36vw,540px);text-align:center}
+    h1 img{display:block;width:100%;height:auto}
+    p{margin:clamp(22px,4vh,44px) auto 0;font-size:clamp(17px,1.52vw,25px);text-wrap:balance;text-shadow:0 2px 3px #16091c}
+    .cta{display:flex;align-items:center;justify-content:center;gap:.48em;min-height:clamp(78px,7vw,114px);margin:clamp(22px,4vh,44px) 4px 0;background:linear-gradient(#ffbd8b,#ffa080);color:#311629;text-decoration:none;font-size:clamp(20px,1.95vw,32px);font-weight:1000;line-height:1.15;box-shadow:0 0 0 5px #180c20,0 8px 0 5px #180c20,inset 5px 5px #ffe2b9,inset -5px -5px #e5807e,inset 0 -10px #f28a7f;transition:transform .15s,filter .15s}
+    .cta svg{width:1.1em;flex:none;fill:currentColor}
+    .cta:hover{transform:translateY(-3px);filter:brightness(1.09)}
+    .cta:active{transform:translateY(4px)}
+    .cta:focus-visible{outline:4px solid white;outline-offset:10px}
+    small{display:block;margin:27px 0 0;color:#ffe0de;font-size:clamp(14px,1.14vw,18px);font-weight:800;text-shadow:0 2px 3px #16091c}
+    @media(prefers-reduced-motion:no-preference){
+      [data-enter]{animation:arrive .48s ease-out both}
+      @keyframes arrive{from{opacity:0;transform:translateY(12px)}}
+    }
+    @media(max-width:940px),(max-aspect-ratio:11/10){
+      main{align-items:start;justify-items:center;padding:clamp(36px,8svh,110px) 6vw 43svh}
+      .content{width:min(88vw,465px)}
+      .scene{height:65%;top:auto;object-position:60% bottom}
+      main::before{background:linear-gradient(#1b1024 35%,#1b1024ed 39%,#1b10248f 51%,transparent 73%)}
+      p{font-size:clamp(17px,4.4vw,22px);margin-top:24px}
+      .cta{font-size:clamp(18px,5.1vw,26px);margin-top:26px}
+      small{font-size:clamp(14px,3.8vw,16px)}
+    }
+    @media(max-height:520px) and (orientation:landscape){
+      main{align-items:center;justify-items:start;padding:28px 5vw}
+      .content{width:min(48vw,365px)}
+      .scene{height:100%}
+      main::before{background:linear-gradient(90deg,#150b22ee,#1b0e22a8 42%,transparent 77%)}
+      h1 img{width:72%;margin:auto}
+      p{font-size:16px;margin-top:12px}
+      .cta{min-height:58px;font-size:18px;margin-top:18px}
+      small{font-size:13px;margin-top:21px}
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="scene" src="fox.webp" alt="" fetchpriority="high">
+    <div class="content" data-enter>
+      <h1><img src="logo.svg" width="432" height="154" alt="Keffir Launcher"></h1>
+      <p>Заходи на сервер Keffir!<br>Лаунчер сам установит сборку Better Than Adventure! и моды.</p>
+      <a class="cta" href="https://github.com/keffir-4ik/KeffirLauncher/releases/download/launcher-2.0.0-alpha.9/KeffirLauncher-2.0.0-alpha.9-x64-setup.exe" download>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 1h4v10h5v2h-2v2h-2v2h-2v2h-2v-2H9v-2H7v-2H5v-2h5ZM2 17h3v3h14v-3h3v6H2Z"/></svg>
+        Скачать для Windows
+      </a>
+      <small>Windows x64 &nbsp;·&nbsp; 297 МБ &nbsp;·&nbsp; Alpha 9</small>
+    </div>
+  </main>
+</body>
+</html>
