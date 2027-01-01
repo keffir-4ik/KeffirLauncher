@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#201127">
+  <meta name="theme-color" content="#191412">
   <meta name="page-type" content="software">
   <meta name="site-kind" content="gaming">
   <title>Скачать Keffir Launcher для Windows</title>
@@ -12,48 +12,141 @@
   <meta property="og:title" content="Keffir Launcher для Windows">
   <meta property="og:description" content="Скачай лаунчер и заходи на сервер Keffir.">
   <meta property="og:image" content="https://keffir-4ik.github.io/KeffirLauncher/fox.webp">
-  <link rel="icon" href="face.svg">
+  <link rel="icon" href="fox-head.svg" type="image/svg+xml">
   <link rel="preload" href="fox.webp" as="image">
+  <link rel="preload" href="PixelifySans.ttf" as="font" type="font/ttf" crossorigin>
   <style>
-    @font-face{font-family:Keffir;src:url(latin.woff2);font-weight:200 1000;font-display:swap}
-    @font-face{font-family:Keffir;src:url(cyrillic.woff2);font-weight:200 1000;font-display:swap;unicode-range:U+0400-052F}
-    *{box-sizing:border-box}
-    body,h1,p{margin:0}
-    body{background:#1b1024;color:#ffefdf;font:750 18px/1.45 Keffir,system-ui,sans-serif}
-    main{isolation:isolate;position:relative;display:grid;align-items:center;min-height:100vh;min-height:100svh;padding:clamp(36px,6vh,92px) 7vw}
-    .scene{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% bottom;z-index:-2}
-    main::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#150b22f5 0%,#1b0e22c9 31%,#1b0e220f 67%,transparent);z-index:-1}
-    .content{width:min(36vw,540px);text-align:center}
-    h1 img{display:block;width:100%;height:auto}
-    p{margin:clamp(22px,4vh,44px) auto 0;font-size:clamp(17px,1.52vw,25px);text-wrap:balance;text-shadow:0 2px 3px #16091c}
-    .cta{display:flex;align-items:center;justify-content:center;gap:.48em;min-height:clamp(78px,7vw,114px);margin:clamp(22px,4vh,44px) 4px 0;background:linear-gradient(#ffbd8b,#ffa080);color:#311629;text-decoration:none;font-size:clamp(20px,1.95vw,32px);font-weight:1000;line-height:1.15;box-shadow:0 0 0 5px #180c20,0 8px 0 5px #180c20,inset 5px 5px #ffe2b9,inset -5px -5px #e5807e,inset 0 -10px #f28a7f;transition:transform .15s,filter .15s}
-    .cta svg{width:1.1em;flex:none;fill:currentColor}
-    .cta:hover{transform:translateY(-3px);filter:brightness(1.09)}
-    .cta:active{transform:translateY(4px)}
-    .cta:focus-visible{outline:4px solid white;outline-offset:10px}
-    small{display:block;margin:27px 0 0;color:#ffe0de;font-size:clamp(14px,1.14vw,18px);font-weight:800;text-shadow:0 2px 3px #16091c}
-    @media(prefers-reduced-motion:no-preference){
-      [data-enter]{animation:arrive .48s ease-out both}
-      @keyframes arrive{from{opacity:0;transform:translateY(12px)}}
+    @font-face {
+      font-family: "Pixelify Sans";
+      src: url("PixelifySans.ttf") format("truetype");
+      font-weight: 400 700;
+      font-display: swap;
     }
-    @media(max-width:940px),(max-aspect-ratio:11/10){
-      main{align-items:start;justify-items:center;padding:clamp(36px,8svh,110px) 6vw 43svh}
-      .content{width:min(88vw,465px)}
-      .scene{height:65%;top:auto;object-position:60% bottom}
-      main::before{background:linear-gradient(#1b1024 35%,#1b1024ed 39%,#1b10248f 51%,transparent 73%)}
-      p{font-size:clamp(17px,4.4vw,22px);margin-top:24px}
-      .cta{font-size:clamp(18px,5.1vw,26px);margin-top:26px}
-      small{font-size:clamp(14px,3.8vw,16px)}
+    :root {
+      --fox: #ff8639;
+      --snow: #fff7eb;
+      --ink: #100e0d;
+      --step: clamp(3px, .35vw, 5px);
     }
-    @media(max-height:520px) and (orientation:landscape){
-      main{align-items:center;justify-items:start;padding:28px 5vw}
-      .content{width:min(48vw,365px)}
-      .scene{height:100%}
-      main::before{background:linear-gradient(90deg,#150b22ee,#1b0e22a8 42%,transparent 77%)}
-      h1 img{width:72%;margin:auto}
-      p{font-size:16px;margin-top:12px}
-      .cta{min-height:58px;font-size:18px;margin-top:18px}
-      small{font-size:13px;margin-top:21px}
+    * { box-sizing: border-box }
+    body, h1, p { margin: 0 }
+    body {
+      background: #191412;
+      color: var(--snow);
+      font: 500 18px/1.3 "Pixelify Sans", system-ui, sans-serif;
+      text-shadow: 2px 2px 0 #100b07;
+    }
+    main {
+      isolation: isolate;
+      position: relative;
+      display: grid;
+      align-items: center;
+      min-height: 100vh;
+      min-height: 100svh;
+      padding: 5vh 7vw;
+    }
+    .scene, main::before { position: absolute; inset: 0; pointer-events: none }
+    .scene {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 55% bottom;
+      z-index: -2;
+    }
+    main::before {
+      content: "";
+      background: linear-gradient(90deg, #0d0a09ed, #130e0bba 30%, #170d040e 61%, transparent 76%),
+        linear-gradient(#08050240, transparent 17%, transparent 87%, #14080042);
+      z-index: -1;
+    }
+    .content { width: clamp(400px, 38vw, 560px); text-align: center }
+    h1 img {
+      display: block;
+      width: 97%;
+      height: auto;
+      margin: auto;
+      filter: drop-shadow(0 5px 0 #0006);
+    }
+    p {
+      margin-top: clamp(20px, 3.5vh, 36px);
+      font-size: clamp(20px, 1.8vw, 27px);
+      text-wrap: balance;
+    }
+    strong { color: #ffb268; font-weight: 650 }
+    .cta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: .48em;
+      min-height: clamp(88px, 8vw, 124px);
+      margin-top: clamp(24px, 4vh, 42px);
+      padding: 10px 6px calc(10px + 2 * var(--step));
+      border: var(--step) solid var(--ink);
+      background: var(--fox) url("fox-stone.svg") 0 0 / 208px 80px;
+      color: #28170e;
+      text-shadow: 0 2px #ffbd7d;
+      text-decoration: none;
+      font-size: clamp(24px, 2.26vw, 34px);
+      font-weight: 700;
+      line-height: 1.15;
+      box-shadow: inset 0 var(--step) #ffc78b, inset var(--step) 0 #ffb264,
+        inset calc(-1 * var(--step)) 0 #d4570e, inset 0 calc(-2 * var(--step)) #9d390d,
+        inset 0 calc(-3 * var(--step)) #e35b10, 0 var(--step) #0008;
+      transition: transform 90ms steps(2), filter 90ms;
+    }
+    .cta svg { width: 1.1em; flex: none; fill: currentColor; filter: drop-shadow(0 2px #ffbd7d) }
+    .cta:hover { transform: translateY(-2px); filter: brightness(1.12); outline: 2px solid var(--snow); outline-offset: -2px }
+    .cta:active { transform: translateY(3px); filter: brightness(.97) }
+    .cta:focus-visible { outline: 3px solid var(--snow); outline-offset: 5px }
+    small {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: clamp(18px, 2.8vh, 28px);
+      font-size: clamp(16px, 1.4vw, 21px);
+      color: #f3e5d6;
+    }
+    small span + span::before {
+      content: "";
+      display: inline-block;
+      width: .26em;
+      height: .26em;
+      margin: 0 .72em;
+      vertical-align: middle;
+      background: var(--fox);
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      [data-enter] { animation: arrive 240ms steps(5) both }
+      @keyframes arrive { from { opacity: 0; translate: 0 8px } }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .cta { transition: none }
+      .cta:hover, .cta:active { transform: none }
+    }
+    @media (max-width: 1000px) and (orientation: landscape) {
+      main { padding-inline: 5vw }
+      .content { width: 43vw }
+      p { font-size: 2.12vw }
+      .cta { font-size: 2.62vw }
+    }
+    @media (max-aspect-ratio: 11/10), (max-width: 700px) and (min-height: 521px) {
+      main { align-items: start; justify-items: center; padding: clamp(25px, 7svh, 90px) 5vw 33svh }
+      .content { width: min(90vw, 480px) }
+      .scene { height: 71%; top: auto; object-position: 61% bottom }
+      main::before { background: linear-gradient(#191412 29%, #191412ed 35%, #1914129c 51%, transparent 73%) }
+      p { font-size: clamp(17px, 4.9vw, 24px); margin-top: 2.7svh }
+      .cta { font-size: clamp(18px, 5.48vw, 29px); margin-top: 3svh; min-height: clamp(68px, 10svh, 104px) }
+      small { font-size: clamp(15px, 4vw, 19px) }
+    }
+    @media (max-height: 660px) and (orientation: landscape) {
+      main { align-items: center; justify-items: start; padding: 4vh 5vw }
+      .content { width: min(47vw, 420px) }
+      .scene { height: 100%; object-position: 50% bottom }
+      main::before { background: linear-gradient(90deg, #100e0df2, #191412ac 42%, transparent 77%) }
+      h1 img { width: min(86%, 65vh) }
+      p { font-size: clamp(15px, 2.35vw, 21px); margin-top: 3vh }
+      .cta { min-height: clamp(52px, 15vh, 88px); font-size: min(2.94vw, 25px); margin-top: 4vh }
+      small { font-size: clamp(13px, 2vw, 17px); margin-top: 4vh }
     }
   </style>
 </head>
@@ -61,13 +154,13 @@
   <main>
     <img class="scene" src="fox.webp" alt="" fetchpriority="high">
     <div class="content" data-enter>
-      <h1><img src="logo.svg" width="432" height="154" alt="Keffir Launcher"></h1>
-      <p>Заходи на сервер Keffir!<br>Лаунчер сам установит сборку Better Than Adventure! и моды.</p>
-      <a class="cta" href="https://github.com/keffir-4ik/KeffirLauncher/releases/download/launcher-2.0.0-alpha.10/KeffirLauncher-2.0.0-alpha.10-x64-setup.exe" download>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 1h4v10h5v2h-2v2h-2v2h-2v2h-2v-2H9v-2H7v-2H5v-2h5ZM2 17h3v3h14v-3h3v6H2Z"/></svg>
+      <h1><img src="fox-title.svg" width="432" height="202" alt="Keffir Launcher"></h1>
+      <p>Заходи на сервер Keffir!<br>Лаунчер сам установит сборку<br><strong>Better Than Adventure!</strong> и моды.</p>
+      <a class="cta" href="https://github.com/keffir-4ik/KeffirLauncher/releases/download/launcher-2.0.0-alpha.11/KeffirLauncher-2.0.0-alpha.11-x64-setup.exe" download>
+        <svg viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><path d="M7 1h2v6h3v2h-2v2H8v1H7v-1H6V9H4V7h3zM1 11h2v2h10v-2h2v4H1z"/></svg>
         Скачать для Windows
       </a>
-      <small>Windows x64 &nbsp;·&nbsp; 297 МБ &nbsp;·&nbsp; Alpha 10</small>
+      <small><span>Windows x64</span> <span>297 МБ</span> <span>Alpha 11</span></small>
     </div>
   </main>
 </body>

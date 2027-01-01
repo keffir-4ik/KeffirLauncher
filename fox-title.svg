@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 202" fill-rule="evenodd" shape-rendering="crispEdges">
+  <defs>
+    <path id="logo" d="M8 8h24v34h9V32h9V20h8V8h24v22h-9v12h-9v14h9v12h9v30H58V77h-8V66H32v32H8Z
+ M92 8h61v21h-37v14h31v19h-31v15h37v21H92Z
+ M163 8h61v21h-37v16h31v20h-31v33h-24Z
+ M234 8h61v21h-37v16h31v20h-31v33h-24Z
+ M305 8h44v18h-10v54h10v18h-44V80h10V26h-10Z
+ M359 8h55v9h10v39h-11v11h11v31h-23V76h-9V66h-10v32h-23Z M382 29h19v17h-19Z"/>
+    <path id="sub" d="M0 0v7h5V5.5H1.5V0ZM8 1.5h1.5V0h3v1.5H14V7h-1.5V5h-3v2H8Zm1.5 0v2h3v-2ZM17 0h1.5v5.5h3V0H23v5.5h-1.5V7h-3V5.5H17ZM26 0h1.5v1.5H29V3h1.5V0H32v7h-1.5V5H29V3.5h-1.5V7H26ZM35 1.5h1.5V0H41v1.5h-4.5v4H41V7h-4.5V5.5H35ZM44 0h1.5v2.75h3V0H50v7h-1.5V4.25h-3V7H44ZM53 0h5.5v1.5h-4v1.25H58v1.5h-3.5V5.5h4V7H53ZM62 0h4.5v1.5H68v2.75h-1.5v1.25H68V7h-1.5V5.5H65V4.25h-1.5V7H62Zm1.5 1.5v1.25h3V1.5Z"/>
+    <clipPath id="face"><use href="#logo" clip-rule="evenodd"/></clipPath>
+    <pattern id="stone" width="72" height="56" patternUnits="userSpaceOnUse">
+      <path fill="#fff5df" d="M0 0h72v56H0z"/>
+      <path fill="#f3e5cc" d="M5 9h15v6H5zm15 6h7v7h-7zm36 32h10v5H56z"/>
+      <path fill="#fffdf3" d="M28 34h17v6H28zm17-7h7v7h-7z"/>
+    </pattern>
+    <g id="ear">
+      <path fill="#100c0b" d="M12 52V0h36v7h9v8h9v9h9v9h9v19Z"/>
+      <path fill="#fff6ea" d="M19 48V7h22v7h9v8h9v9h9v9h9v8Z"/>
+      <path fill="#ff8639" d="M19 48V21h9v5h8v-6h14v2h9v9h9v9h9v8Z"/>
+      <path fill="#9e3f17" d="M28 48V30h13v6h10v6h8v6Z"/>
+      <path fill="#ffc388" d="M19 22h5v24h-5z"/>
+    </g>
+    <path id="spark" d="M8 135h26v-4h8v-7h8v7h7v4h7v6h-7v4h-7v7h-8v-7h-8v-4H8z"/>
+  </defs>
+  <use href="#ear"/><use href="#ear" transform="translate(432) scale(-1 1)"/>
+  <g transform="translate(0 41)">
+    <g stroke="#100c0b" stroke-width="14"><use href="#logo" y="13"/><use href="#logo"/></g>
+    <use href="#logo" fill="#85310e" y="14"/>
+    <use href="#logo" fill="#d55a16" y="9"/>
+    <use href="#logo" fill="#ff9d46" y="5"/>
+    <use href="#logo" fill="url(#stone)"/>
+    <g clip-path="url(#face)">
+      <path fill="#fff" d="M0 8h432v6H0z"/>
+      <path fill="#c6a592" d="M0 92h432v6H0z"/>
+      <path fill="#dfc5ae" d="M0 86h70v6H0zm115-5h28v6h-28zm81-21h27v6h-27zm128 26h47v6h-47zM70 37h8v6h-8zm182-14h7v7h-7zm-76 21h7v7h-7z"/>
+      <path fill="#af907c" d="M32 98v-8h-6v-8h-6v-6h-5v-6h5v5h6v6h6v6h6v11zm104-90h6v8h-6v6h-5v6h-5v-8h5v-6h5zm137 0h5v9h6v7h-5v-5h-6zm86 74h6v-6h5v-6h6v6h-5v6h-6v6h-6z"/>
+    </g>
+    <g stroke="#100c0b" stroke-width="1.8" paint-order="stroke" fill="#ff8639">
+      <use href="#sub" transform="translate(80 126) scale(4 3.65)"/>
+    </g>
+    <g fill="#ff8639" stroke="#100c0b" stroke-width="6" paint-order="stroke">
+      <use href="#spark"/><use href="#spark" transform="translate(432) scale(-1 1)"/>
+    </g>
+    <path fill="#fff3d4" d="M42 135h8v6h-8zm340 0h8v6h-8z"/>
+  </g>
+</svg>
